@@ -54,7 +54,7 @@
   <body>
     <noscript>You need to enable JavaScript to run budgetly.</noscript>
     <div id="root"></div>
-    <script src="./app/static/js/web/AppEntry-1d2a8cc2dac4fad3f7d80b8b8c1b881f.js" defer></script>
+    <script src="./app.js" defer onerror="document.getElementById('root').innerHTML='<div style=\'padding:24px;font-family:sans-serif\'><h3>Missing app.js</h3><p>Make sure all files from budgetly-ios-pwa.zip (including app.js) were uploaded to the root of your repo.</p></div>'"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
